@@ -1,0 +1,4 @@
+window.Templates = window.Templates || {};
+window.Templates.cardArtikel = function(item) {
+  return '\n    <article class="card card-article animate-fade">\n      <a class="card-link" href="' + AppUtils.resolveLink('pages/artikel.html?id=' + encodeURIComponent(item.id)) + '">\n        <div class="card-media"><img src="' + AppUtils.getAssetPath(item.thumbnail) + '" alt="' + AppUtils.safe(item.title) + '"></div>\n        <div class="card-body">\n          <span class="card-tag">' + AppUtils.safe(item.category) + '</span>\n          <h3>' + AppUtils.safe(item.title) + '</h3>\n          <p>' + AppUtils.safe(item.excerpt) + '</p>\n          <div class="card-meta">' + AppUtils.safe(item.author) + ' · ' + AppUtils.formatDate(item.date) + '</div>\n        </div>\n      </a>\n    </article>\n  ';
+};
